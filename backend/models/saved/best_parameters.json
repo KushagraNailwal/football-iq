@@ -1,0 +1,9 @@
+{
+    "classifier__bootstrap": true,
+    "classifier__class_weight": "balanced_subsample",
+    "classifier__max_depth": 12,
+    "classifier__max_features": "sqrt",
+    "classifier__min_samples_leaf": 4,
+    "classifier__min_samples_split": 14,
+    "classifier__n_estimators": 359
+}

@@ -1,0 +1,154 @@
+Feature,Mean Absolute SHAP
+numeric__PSCA,0.008618616098535979
+numeric__PSCH,0.008140816508783025
+numeric__MaxCH,0.0073915291579511174
+numeric__WHCH,0.006562160304130513
+numeric__AvgCA,0.006336403790032053
+numeric__B365CH,0.006310813708884233
+numeric__AvgCH,0.006288025292300263
+numeric__MaxCA,0.00618539602322256
+numeric__IWCA,0.004631172410275833
+numeric__MaxH,0.0038792707608936603
+numeric__BWCH,0.003793301330558081
+numeric__PSH,0.0037244845011832114
+numeric__MaxA,0.0036487043577959214
+numeric__VCCH,0.003618401003338369
+numeric__PSA,0.003556402243692487
+numeric__IWCH,0.003442647572277122
+numeric__B365A,0.003433547971781844
+numeric__B365CA,0.003357294522123621
+numeric__BWA,0.0033320225824061823
+numeric__BWH,0.003280710803089191
+numeric__PSD,0.0031945272385273146
+numeric__PSCD,0.0031389327549142345
+numeric__MaxCD,0.0030345785050866353
+numeric__AvgA,0.0030147087316007917
+numeric__AvgH,0.002988624527503272
+numeric__IWH,0.0029702308664489928
+numeric__VCCA,0.0029300635954247053
+numeric__AwayVenueAvgGoalsConceded,0.0028753570127366796
+numeric__BWCA,0.0028384639733154
+numeric__AvgD,0.0027889580770183342
+numeric__HomeVenueAvgGoalsScored,0.0027886472150020665
+numeric__HomeAvgGoalsConceded,0.0027005769716319503
+numeric__AvgCD,0.002659866358890588
+numeric__WHH,0.0026344631874212912
+numeric__WHD,0.002551705468117545
+numeric__IWA,0.00247607932772528
+numeric__MaxD,0.0024504943573729425
+numeric__B365H,0.00243650221984661
+numeric__AwayAvgPoints,0.00240844301126789
+numeric__VCH,0.0023891592942630563
+numeric__IWCD,0.002362392002100525
+numeric__MaxCAHH,0.0023590552064704303
+numeric__WHCA,0.0023442274380015243
+numeric__MaxCAHA,0.0022628886213566447
+numeric__AvgAHH,0.002258659150420858
+numeric__VCA,0.0022360840852498286
+numeric__AvgCAHH,0.002211016182183996
+numeric__MaxAHA,0.002208793220772657
+numeric__AwayVenueAvgPoints,0.002205195045179671
+numeric__VCD,0.0021785845951263066
+numeric__B365D,0.002137317486653725
+numeric__AwayAvgGoalsScored,0.0021189933327037253
+numeric__AvgCAHA,0.002100128926970148
+numeric__B365CAHH,0.002066813678153486
+numeric__B365AHH,0.0020627066035820082
+numeric__B365CAHA,0.002000832917966729
+numeric__WHA,0.001966701639159641
+numeric__HomeVenueAvgGoalsConceded,0.001966058319818841
+numeric__HomeAvgGoalsScored,0.001945380772278386
+numeric__BWCD,0.0019046800822558822
+numeric__HomeAvgPoints,0.0018654577925367325
+numeric__H2HMatchesPlayed,0.0018618308141145155
+numeric__IWD,0.0018177265700936116
+numeric__MaxAHH,0.0018152766891236494
+numeric__HomeVenueAvgPoints,0.0017657096125965892
+numeric__AwayAvgGoalsConceded,0.0017237822745800365
+numeric__B365AHA,0.0017030906707823951
+numeric__WHCD,0.0016395215895154856
+numeric__AvgAHA,0.001616893741847394
+categorical__Season_2020-21,0.0014842038952513604
+numeric__H2HDrawRate,0.0014560381146909408
+numeric__AwayWinRate,0.001421815066672513
+numeric__HomeVenueWinRate,0.0013920974673153614
+numeric__AwayVenueAvgGoalsScored,0.001373544024125593
+numeric__VCCD,0.0013129273984684763
+numeric__BWD,0.001269687892679285
+numeric__B365CD,0.0011819702012032178
+numeric__AwayVenueWinRate,0.0010580758316724433
+numeric__H2HAwayWinRate,0.0010368470007161932
+numeric__HomeWinRate,0.0010354925668346307
+categorical__Season_2022-23,0.0008213839962238378
+numeric__H2HHomeWinRate,0.0007391331125170137
+categorical__Season_2021-22,0.0006573376361276829
+categorical__HomeTeam_Chelsea,0.0005686049420837035
+categorical__HomeTeam_Everton,0.0004934722814195781
+numeric__HomeVenueMatchesPlayed,0.0004757504776887161
+numeric__AwayVenueMatchesPlayed,0.00043978331131403874
+categorical__HomeTeam_Brighton,0.0004261068738545014
+categorical__AwayTeam_Aston Villa,0.00042482186701663896
+categorical__HomeTeam_Watford,0.0004117572773738277
+numeric__HomeMatchesPlayed,0.0003586978872032587
+categorical__HomeTeam_Crystal Palace,0.00033574494098993947
+categorical__AwayTeam_Liverpool,0.0002618402849811886
+categorical__HomeTeam_Man City,0.00025359329482252087
+categorical__HomeTeam_Leeds,0.00024983476104699034
+categorical__HomeTeam_Man United,0.0002429449855243974
+categorical__AwayTeam_Newcastle,0.00023907884133810313
+categorical__AwayTeam_Brighton,0.00019805571940457726
+categorical__AwayTeam_Burnley,0.00016316850986945316
+categorical__HomeTeam_Wolves,0.00016123590310315877
+categorical__AwayTeam_Brentford,0.00015383876057873823
+categorical__AwayTeam_Arsenal,0.0001394313500858864
+categorical__AwayTeam_Crystal Palace,0.00012481286438456845
+categorical__HomeTeam_Nott'm Forest,0.00012277087042187945
+categorical__HomeTeam_Newcastle,0.00011788632316187874
+categorical__AwayTeam_Fulham,0.00011203827128053593
+categorical__AwayTeam_Tottenham,0.00011101803433989417
+categorical__AwayTeam_Southampton,0.00011055079643637065
+categorical__HomeTeam_Arsenal,0.00010831402715101701
+categorical__AwayTeam_Leeds,0.00010822426723836639
+categorical__HomeTeam_Liverpool,9.737123178121605e-05
+categorical__HomeTeam_Leicester,9.65108273143271e-05
+categorical__HomeTeam_Southampton,8.956818878217015e-05
+categorical__HomeTeam_Burnley,8.259283453138024e-05
+categorical__HomeTeam_Tottenham,7.932720772521604e-05
+categorical__AwayTeam_Chelsea,7.113696530601098e-05
+categorical__HomeTeam_Brentford,6.962378900010125e-05
+categorical__AwayTeam_Man City,6.852265574916855e-05
+categorical__AwayTeam_Wolves,6.816746181949169e-05
+numeric__AwayMatchesPlayed,6.428409163307248e-05
+categorical__AwayTeam_West Ham,6.427606238520638e-05
+categorical__HomeTeam_West Ham,6.283234843548588e-05
+categorical__HomeTeam_Aston Villa,6.03549598635421e-05
+categorical__AwayTeam_Man United,5.04919609690166e-05
+categorical__AwayTeam_Leicester,4.6124115313317794e-05
+categorical__AwayTeam_Sheffield United,4.3709970744427324e-05
+categorical__HomeTeam_Fulham,4.276515861410637e-05
+categorical__AwayTeam_Everton,3.995457475367159e-05
+categorical__AwayTeam_West Brom,1.700431002332412e-05
+categorical__HomeTeam_Bournemouth,1.662975859441601e-05
+categorical__HomeTeam_West Brom,1.5293281520216936e-05
+categorical__HomeTeam_Sheffield United,1.2140376607726652e-05
+categorical__HomeTeam_Norwich,1.2132233856870351e-05
+categorical__AwayTeam_Norwich,1.0897940861166358e-05
+categorical__AwayTeam_Watford,4.682423020338153e-06
+numeric__BFH,0.0
+numeric__BFD,0.0
+numeric__BFED,0.0
+numeric__BFEH,0.0
+numeric__BFA,0.0
+numeric__BFCA,0.0
+numeric__BFECD,0.0
+numeric__BFECH,0.0
+numeric__BFEAHA,0.0
+numeric__BFEAHH,0.0
+numeric__BFECA,0.0
+numeric__BFECAHA,0.0
+numeric__BFECAHH,0.0
+numeric__BFCD,0.0
+numeric__BFCH,0.0
+numeric__BFEA,0.0
+categorical__AwayTeam_Bournemouth,0.0
+categorical__AwayTeam_Nott'm Forest,0.0

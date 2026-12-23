@@ -1,0 +1,159 @@
+{
+  "total_matches": 2370,
+  "seasons": [
+    "2020-21",
+    "2021-22",
+    "2022-23",
+    "2023-24",
+    "2024-25",
+    "2025-26",
+    "2026-27"
+  ],
+  "date_range": [
+    "2020-09-12",
+    "2026-11-02"
+  ],
+  "eval_protocol": "Expanding walk-forward (1610 matches across 5 seasons)",
+  "previous_model": {
+    "name": "Legacy Random Forest (imputed odds)",
+    "accuracy": 0.542,
+    "macro_f1": 0.4625,
+    "log_loss": 1.3146,
+    "draw_recall": 0.1031,
+    "test_rows": 417
+  },
+  "stats_only": {
+    "model_name": "Poisson (Dixon-Coles)",
+    "feature_count": 85,
+    "metrics": {
+      "Model": "Poisson (Dixon-Coles)",
+      "Accuracy": 0.5354037267080746,
+      "Log Loss": 0.9825874763943618,
+      "Brier Score": 0.5852445387758056,
+      "Macro F1": 0.39642488477155663,
+      "Balanced Accuracy": 0.4582650015882514,
+      "Draw Recall": 0.0
+    },
+    "test_rows": 1610,
+    "test_seasons": [
+      "2022-23",
+      "2023-24",
+      "2024-25",
+      "2025-26",
+      "2026-27"
+    ]
+  },
+  "odds_enhanced": {
+    "model_name": "Market + Poisson Blend",
+    "feature_count": 90,
+    "metrics": {
+      "Model": "Market + Poisson Blend",
+      "Accuracy": 0.5391304347826087,
+      "Log Loss": 0.9686327979780875,
+      "Brier Score": 0.5762020231355651,
+      "Macro F1": 0.4002415458937198,
+      "Balanced Accuracy": 0.46277766696954253,
+      "Draw Recall": 0.0
+    },
+    "test_rows": 1610,
+    "test_seasons": [
+      "2022-23",
+      "2023-24",
+      "2024-25",
+      "2025-26",
+      "2026-27"
+    ]
+  },
+  "walk_forward_summary": [
+    {
+      "Model": "Market Odds Baseline",
+      "Accuracy": 0.5428571428571428,
+      "Log Loss": 0.9682693538353806,
+      "Brier Score": 0.5760102911084521,
+      "Macro F1": 0.4029569708668416,
+      "Balanced Accuracy": 0.4657759531355037,
+      "Draw Recall": 0.0
+    },
+    {
+      "Model": "Market + Poisson Blend",
+      "Accuracy": 0.5391304347826087,
+      "Log Loss": 0.9686327979780875,
+      "Brier Score": 0.5762020231355651,
+      "Macro F1": 0.4002415458937198,
+      "Balanced Accuracy": 0.46277766696954253,
+      "Draw Recall": 0.0
+    },
+    {
+      "Model": "Poisson (Dixon-Coles)",
+      "Accuracy": 0.5354037267080746,
+      "Log Loss": 0.9825874763943618,
+      "Brier Score": 0.5852445387758056,
+      "Macro F1": 0.39642488477155663,
+      "Balanced Accuracy": 0.4582650015882514,
+      "Draw Recall": 0.0
+    },
+    {
+      "Model": "Stats Ensemble (Poisson+LR+RF)",
+      "Accuracy": 0.5322981366459627,
+      "Log Loss": 0.9832692844196642,
+      "Brier Score": 0.5857938381616346,
+      "Macro F1": 0.39290757187778635,
+      "Balanced Accuracy": 0.45440979840288404,
+      "Draw Recall": 0.0
+    },
+    {
+      "Model": "Extra Trees",
+      "Accuracy": 0.5279503105590062,
+      "Log Loss": 0.9899033722081231,
+      "Brier Score": 0.5895850900512968,
+      "Macro F1": 0.3896342883764268,
+      "Balanced Accuracy": 0.4505647526390828,
+      "Draw Recall": 0.0
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.5192546583850932,
+      "Log Loss": 0.990601526260847,
+      "Brier Score": 0.5901942355711923,
+      "Macro F1": 0.38606373334539984,
+      "Balanced Accuracy": 0.4470392039536379,
+      "Draw Recall": 0.0
+    },
+    {
+      "Model": "Elo-Only Baseline",
+      "Accuracy": 0.529192546583851,
+      "Log Loss": 0.9913583041320005,
+      "Brier Score": 0.5913264768203809,
+      "Macro F1": 0.3963670290126542,
+      "Balanced Accuracy": 0.4602087627152451,
+      "Draw Recall": 0.0
+    },
+    {
+      "Model": "HistGradientBoosting",
+      "Accuracy": 0.5161490683229814,
+      "Log Loss": 1.0005112515652363,
+      "Brier Score": 0.5963321532560721,
+      "Macro F1": 0.40325910867147235,
+      "Balanced Accuracy": 0.4457311968107482,
+      "Draw Recall": 0.03836317135549872
+    },
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.5118012422360249,
+      "Log Loss": 1.0021583202375848,
+      "Brier Score": 0.5978681106503434,
+      "Macro F1": 0.3966453380274579,
+      "Balanced Accuracy": 0.4362129843106308,
+      "Draw Recall": 0.04092071611253197
+    },
+    {
+      "Model": "Class Prior Baseline",
+      "Accuracy": 0.4422360248447205,
+      "Log Loss": 1.0725471235517035,
+      "Brier Score": 0.6492326324009873,
+      "Macro F1": 0.20442147573930522,
+      "Balanced Accuracy": 0.3333333333333333,
+      "Draw Recall": 0.0
+    }
+  ]
+}

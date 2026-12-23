@@ -1,0 +1,460 @@
+Class,Feature,Mean Absolute SHAP
+Away Win,numeric__HomeAvgGoalsScored,0.002220700034288309
+Away Win,numeric__HomeAvgGoalsConceded,0.0018568586172184739
+Away Win,numeric__HomeWinRate,0.0007881983387747116
+Away Win,numeric__HomeAvgPoints,0.0014132559291388021
+Away Win,numeric__HomeMatchesPlayed,0.0005186801303341494
+Away Win,numeric__AwayAvgGoalsScored,0.0018146832674324153
+Away Win,numeric__AwayAvgGoalsConceded,0.0011729892796600498
+Away Win,numeric__AwayWinRate,0.0013717862843319814
+Away Win,numeric__AwayAvgPoints,0.002963001603455047
+Away Win,numeric__AwayMatchesPlayed,7.420316041036893e-05
+Away Win,numeric__HomeVenueAvgGoalsScored,0.0028357452773630095
+Away Win,numeric__HomeVenueAvgGoalsConceded,0.0011649403993409765
+Away Win,numeric__HomeVenueWinRate,0.001269697126948614
+Away Win,numeric__HomeVenueAvgPoints,0.001573584521726486
+Away Win,numeric__HomeVenueMatchesPlayed,0.0006438237446250747
+Away Win,numeric__AwayVenueAvgGoalsScored,0.0016969124488189443
+Away Win,numeric__AwayVenueAvgGoalsConceded,0.0036200127117879226
+Away Win,numeric__AwayVenueWinRate,0.0009351299435491474
+Away Win,numeric__AwayVenueAvgPoints,0.002186330401461361
+Away Win,numeric__AwayVenueMatchesPlayed,0.000591249238049322
+Away Win,numeric__H2HHomeWinRate,0.0006062590174321199
+Away Win,numeric__H2HAwayWinRate,0.0008253600034871979
+Away Win,numeric__H2HDrawRate,0.0009292954351929677
+Away Win,numeric__H2HMatchesPlayed,0.00212818386854145
+Away Win,numeric__B365H,0.002473538127811898
+Away Win,numeric__B365D,0.002806686576948131
+Away Win,numeric__B365A,0.0032369053797102814
+Away Win,numeric__BWH,0.004083681066924482
+Away Win,numeric__BWD,0.001310693370097683
+Away Win,numeric__BWA,0.0041536968627284765
+Away Win,numeric__IWH,0.002879848769811889
+Away Win,numeric__IWD,0.002016248099714755
+Away Win,numeric__IWA,0.002985909650765982
+Away Win,numeric__PSH,0.0038839212752986717
+Away Win,numeric__PSD,0.004409749110999729
+Away Win,numeric__PSA,0.004281471327381694
+Away Win,numeric__WHH,0.0031572924737408733
+Away Win,numeric__WHD,0.002813507075674317
+Away Win,numeric__WHA,0.001767005076760598
+Away Win,numeric__VCH,0.002205629903380173
+Away Win,numeric__VCD,0.002476277715422623
+Away Win,numeric__VCA,0.0024806820224435077
+Away Win,numeric__MaxH,0.005130416361655274
+Away Win,numeric__MaxD,0.002609719858452523
+Away Win,numeric__MaxA,0.004441968261960328
+Away Win,numeric__AvgH,0.0033631161417174526
+Away Win,numeric__AvgD,0.0034508722720143483
+Away Win,numeric__AvgA,0.0032531967225123723
+Away Win,numeric__B365AHH,0.0015738272562021481
+Away Win,numeric__B365AHA,0.0013400308878644296
+Away Win,numeric__MaxAHH,0.0015802368340913685
+Away Win,numeric__MaxAHA,0.0017774769861328703
+Away Win,numeric__AvgAHH,0.0020923541735460103
+Away Win,numeric__AvgAHA,0.0012445489463502068
+Away Win,numeric__B365CH,0.006625437447179975
+Away Win,numeric__B365CD,0.0013944104529763802
+Away Win,numeric__B365CA,0.0044326699171586765
+Away Win,numeric__BWCH,0.004106631612370174
+Away Win,numeric__BWCD,0.0018773635333805842
+Away Win,numeric__BWCA,0.0037598457127346863
+Away Win,numeric__IWCH,0.003186821780264551
+Away Win,numeric__IWCD,0.0020256335496025278
+Away Win,numeric__IWCA,0.004893203181540328
+Away Win,numeric__PSCH,0.008084472097875366
+Away Win,numeric__PSCD,0.00299390641976546
+Away Win,numeric__PSCA,0.011327678002056658
+Away Win,numeric__WHCH,0.007490249807788407
+Away Win,numeric__WHCD,0.001164804895286982
+Away Win,numeric__WHCA,0.003025248788378993
+Away Win,numeric__VCCH,0.004552924599896801
+Away Win,numeric__VCCD,0.00130194747639329
+Away Win,numeric__VCCA,0.0035752638456192773
+Away Win,numeric__MaxCH,0.0068093889534211775
+Away Win,numeric__MaxCD,0.0028258199012526895
+Away Win,numeric__MaxCA,0.007396319768170343
+Away Win,numeric__AvgCH,0.00770295077673368
+Away Win,numeric__AvgCD,0.002220466205657981
+Away Win,numeric__AvgCA,0.007537713339004259
+Away Win,numeric__B365CAHH,0.0022129636847942388
+Away Win,numeric__B365CAHA,0.001818877776308691
+Away Win,numeric__MaxCAHH,0.0025248864208697545
+Away Win,numeric__MaxCAHA,0.00180245780975479
+Away Win,numeric__AvgCAHH,0.0019288791738931465
+Away Win,numeric__AvgCAHA,0.0021364738612072356
+Away Win,numeric__BFH,0.0
+Away Win,numeric__BFD,0.0
+Away Win,numeric__BFA,0.0
+Away Win,numeric__BFEH,0.0
+Away Win,numeric__BFED,0.0
+Away Win,numeric__BFEA,0.0
+Away Win,numeric__BFEAHH,0.0
+Away Win,numeric__BFEAHA,0.0
+Away Win,numeric__BFCH,0.0
+Away Win,numeric__BFCD,0.0
+Away Win,numeric__BFCA,0.0
+Away Win,numeric__BFECH,0.0
+Away Win,numeric__BFECD,0.0
+Away Win,numeric__BFECA,0.0
+Away Win,numeric__BFECAHH,0.0
+Away Win,numeric__BFECAHA,0.0
+Away Win,categorical__HomeTeam_Arsenal,3.645483730799316e-05
+Away Win,categorical__HomeTeam_Aston Villa,6.887982710644806e-05
+Away Win,categorical__HomeTeam_Bournemouth,2.493579479493717e-05
+Away Win,categorical__HomeTeam_Brentford,0.00010178730725517427
+Away Win,categorical__HomeTeam_Brighton,8.638331319641869e-05
+Away Win,categorical__HomeTeam_Burnley,9.034702757480834e-05
+Away Win,categorical__HomeTeam_Chelsea,0.00021178096842361233
+Away Win,categorical__HomeTeam_Crystal Palace,0.0004871586120972818
+Away Win,categorical__HomeTeam_Everton,0.0007402084221293675
+Away Win,categorical__HomeTeam_Fulham,6.3236288072958e-05
+Away Win,categorical__HomeTeam_Leeds,0.0002012452556846025
+Away Win,categorical__HomeTeam_Leicester,0.00014365003127433365
+Away Win,categorical__HomeTeam_Liverpool,7.281531899602655e-05
+Away Win,categorical__HomeTeam_Man City,7.15288916161194e-05
+Away Win,categorical__HomeTeam_Man United,4.040871618255969e-05
+Away Win,categorical__HomeTeam_Newcastle,0.00011243550295903686
+Away Win,categorical__HomeTeam_Norwich,7.546487349824522e-06
+Away Win,categorical__HomeTeam_Nott'm Forest,0.00018055907087574928
+Away Win,categorical__HomeTeam_Sheffield United,1.821056491159006e-05
+Away Win,categorical__HomeTeam_Southampton,0.00010682426351831674
+Away Win,categorical__HomeTeam_Tottenham,5.9439443796393465e-05
+Away Win,categorical__HomeTeam_Watford,0.0006176359160607411
+Away Win,categorical__HomeTeam_West Brom,1.6524457418607616e-05
+Away Win,categorical__HomeTeam_West Ham,5.4130432150425164e-05
+Away Win,categorical__HomeTeam_Wolves,0.000134978827480109
+Away Win,categorical__AwayTeam_Arsenal,0.0001560222148756125
+Away Win,categorical__AwayTeam_Aston Villa,0.0006339484774576188
+Away Win,categorical__AwayTeam_Bournemouth,0.0
+Away Win,categorical__AwayTeam_Brentford,6.828040446454584e-05
+Away Win,categorical__AwayTeam_Brighton,0.0001563823807876882
+Away Win,categorical__AwayTeam_Burnley,5.999580217717537e-05
+Away Win,categorical__AwayTeam_Chelsea,0.00010131199177571107
+Away Win,categorical__AwayTeam_Crystal Palace,4.369485378753491e-05
+Away Win,categorical__AwayTeam_Everton,3.138771335555218e-05
+Away Win,categorical__AwayTeam_Fulham,6.985922262765495e-05
+Away Win,categorical__AwayTeam_Leeds,4.932886119650206e-05
+Away Win,categorical__AwayTeam_Leicester,4.0990787655141826e-05
+Away Win,categorical__AwayTeam_Liverpool,0.0003861250227473393
+Away Win,categorical__AwayTeam_Man City,9.08310214893589e-05
+Away Win,categorical__AwayTeam_Man United,6.685193404277509e-05
+Away Win,categorical__AwayTeam_Newcastle,0.00010769728921531281
+Away Win,categorical__AwayTeam_Norwich,6.844193272813463e-06
+Away Win,categorical__AwayTeam_Nott'm Forest,0.0
+Away Win,categorical__AwayTeam_Sheffield United,3.197415603955256e-05
+Away Win,categorical__AwayTeam_Southampton,8.645267631942881e-05
+Away Win,categorical__AwayTeam_Tottenham,0.00013615881092678573
+Away Win,categorical__AwayTeam_Watford,1.4051500076321736e-06
+Away Win,categorical__AwayTeam_West Brom,4.404718527254467e-06
+Away Win,categorical__AwayTeam_West Ham,5.8131002771535046e-05
+Away Win,categorical__AwayTeam_Wolves,7.123938798824362e-05
+Away Win,categorical__Season_2020-21,0.0021974407890570347
+Away Win,categorical__Season_2021-22,0.0007214028731104473
+Away Win,categorical__Season_2022-23,0.0010469815680760255
+Draw,numeric__HomeAvgGoalsScored,0.002392244579106927
+Draw,numeric__HomeAvgGoalsConceded,0.003788291833206859
+Draw,numeric__HomeWinRate,0.0013254884087160529
+Draw,numeric__HomeAvgPoints,0.002337456097054605
+Draw,numeric__HomeMatchesPlayed,0.0004858250004014743
+Draw,numeric__AwayAvgGoalsScored,0.002650041492352458
+Draw,numeric__AwayAvgGoalsConceded,0.0021879863185227254
+Draw,numeric__AwayWinRate,0.0020102613507865215
+Draw,numeric__AwayAvgPoints,0.003130028665608159
+Draw,numeric__AwayMatchesPlayed,8.718026237618798e-05
+Draw,numeric__HomeVenueAvgGoalsScored,0.0033437333211323657
+Draw,numeric__HomeVenueAvgGoalsConceded,0.002538842969214714
+Draw,numeric__HomeVenueWinRate,0.001294833824176247
+Draw,numeric__HomeVenueAvgPoints,0.0017912916302169446
+Draw,numeric__HomeVenueMatchesPlayed,0.0005289971890440374
+Draw,numeric__AwayVenueAvgGoalsScored,0.0011158577475746407
+Draw,numeric__AwayVenueAvgGoalsConceded,0.003290644403761188
+Draw,numeric__AwayVenueWinRate,0.0012813439497463943
+Draw,numeric__AwayVenueAvgPoints,0.0029559686871552175
+Draw,numeric__AwayVenueMatchesPlayed,0.00022361909422868504
+Draw,numeric__H2HHomeWinRate,0.0008267078740409328
+Draw,numeric__H2HAwayWinRate,0.0012606840328039666
+Draw,numeric__H2HDrawRate,0.0016507019734088304
+Draw,numeric__H2HMatchesPlayed,0.0011753991212649704
+Draw,numeric__B365H,0.001737376709397864
+Draw,numeric__B365D,0.0016149267311022346
+Draw,numeric__B365A,0.0023748827596266494
+Draw,numeric__BWH,0.0020925647389616287
+Draw,numeric__BWD,0.0010758567634257174
+Draw,numeric__BWA,0.00175460692866055
+Draw,numeric__IWH,0.0018568171895853424
+Draw,numeric__IWD,0.0017403886821575913
+Draw,numeric__IWA,0.001462905774807919
+Draw,numeric__PSH,0.002719145271944444
+Draw,numeric__PSD,0.002834646705903836
+Draw,numeric__PSA,0.0022396133403488035
+Draw,numeric__WHH,0.0015539435866791219
+Draw,numeric__WHD,0.0029692710317845345
+Draw,numeric__WHA,0.001603507495056355
+Draw,numeric__VCH,0.0020263426126304576
+Draw,numeric__VCD,0.0022326504198673463
+Draw,numeric__VCA,0.0016749246037569235
+Draw,numeric__MaxH,0.002291781697291647
+Draw,numeric__MaxD,0.002445794044250856
+Draw,numeric__MaxA,0.0020678215134240785
+Draw,numeric__AvgH,0.002034701589210801
+Draw,numeric__AvgD,0.0027859033825092844
+Draw,numeric__AvgA,0.0020375396218455595
+Draw,numeric__B365AHH,0.00261415460557575
+Draw,numeric__B365AHA,0.002119093672112434
+Draw,numeric__MaxAHH,0.002306329740969657
+Draw,numeric__MaxAHA,0.002922859322981075
+Draw,numeric__AvgAHH,0.00272107487484387
+Draw,numeric__AvgAHA,0.002027823916215441
+Draw,numeric__B365CH,0.0030357606826154526
+Draw,numeric__B365CD,0.0012493295127541948
+Draw,numeric__B365CA,0.0016987669928542656
+Draw,numeric__BWCH,0.0020332308802403607
+Draw,numeric__BWCD,0.0018820334739220253
+Draw,numeric__BWCA,0.0017956221849334904
+Draw,numeric__IWCH,0.0027353035692841555
+Draw,numeric__IWCD,0.00232137285643431
+Draw,numeric__IWCA,0.002621574548527898
+Draw,numeric__PSCH,0.004870013429564125
+Draw,numeric__PSCD,0.0036657415525050523
+Draw,numeric__PSCA,0.0032743825951748093
+Draw,numeric__WHCH,0.002843436434674623
+Draw,numeric__WHCD,0.00193415357534374
+Draw,numeric__WHCA,0.0015636049173119732
+Draw,numeric__VCCH,0.0020614584446289694
+Draw,numeric__VCCD,0.0013013990361264104
+Draw,numeric__VCCA,0.00160323646774152
+Draw,numeric__MaxCH,0.004763442628281351
+Draw,numeric__MaxCD,0.0038748888778946155
+Draw,numeric__MaxCA,0.0028787202752242245
+Draw,numeric__AvgCH,0.003054772987903362
+Draw,numeric__AvgCD,0.002863289112014279
+Draw,numeric__AvgCA,0.0028052500096720865
+Draw,numeric__B365CAHH,0.0022492563493527592
+Draw,numeric__B365CAHA,0.0019907262419480046
+Draw,numeric__MaxCAHH,0.0026392801884741915
+Draw,numeric__MaxCAHA,0.0027342672654181947
+Draw,numeric__AvgCAHH,0.0025040975665791294
+Draw,numeric__AvgCAHA,0.00228543270499989
+Draw,numeric__BFH,0.0
+Draw,numeric__BFD,0.0
+Draw,numeric__BFA,0.0
+Draw,numeric__BFEH,0.0
+Draw,numeric__BFED,0.0
+Draw,numeric__BFEA,0.0
+Draw,numeric__BFEAHH,0.0
+Draw,numeric__BFEAHA,0.0
+Draw,numeric__BFCH,0.0
+Draw,numeric__BFCD,0.0
+Draw,numeric__BFCA,0.0
+Draw,numeric__BFECH,0.0
+Draw,numeric__BFECD,0.0
+Draw,numeric__BFECA,0.0
+Draw,numeric__BFECAHH,0.0
+Draw,numeric__BFECAHA,0.0
+Draw,categorical__HomeTeam_Arsenal,0.00014836741533179088
+Draw,categorical__HomeTeam_Aston Villa,6.255732885329847e-05
+Draw,categorical__HomeTeam_Bournemouth,1.698804917084827e-05
+Draw,categorical__HomeTeam_Brentford,4.365654332899719e-05
+Draw,categorical__HomeTeam_Brighton,0.0005994258748689379
+Draw,categorical__HomeTeam_Burnley,0.00011784090006275611
+Draw,categorical__HomeTeam_Chelsea,0.0008526659315605845
+Draw,categorical__HomeTeam_Crystal Palace,0.00037824960522967095
+Draw,categorical__HomeTeam_Everton,0.0004988947276315092
+Draw,categorical__HomeTeam_Fulham,4.840112212760851e-05
+Draw,categorical__HomeTeam_Leeds,0.0003725314597054621
+Draw,categorical__HomeTeam_Leicester,8.85369684667081e-05
+Draw,categorical__HomeTeam_Liverpool,0.00013947132652423778
+Draw,categorical__HomeTeam_Man City,0.00032630519552622974
+Draw,categorical__HomeTeam_Man United,0.0003394697101693632
+Draw,categorical__HomeTeam_Newcastle,0.00011993209793047839
+Draw,categorical__HomeTeam_Norwich,1.8191300371980343e-05
+Draw,categorical__HomeTeam_Nott'm Forest,0.00017028977772800917
+Draw,categorical__HomeTeam_Sheffield United,9.317549344374583e-06
+Draw,categorical__HomeTeam_Southampton,0.0001069606220080138
+Draw,categorical__HomeTeam_Tottenham,9.575222485239851e-05
+Draw,categorical__HomeTeam_Watford,0.0004233267337555205
+Draw,categorical__HomeTeam_West Brom,1.7743515292851967e-05
+Draw,categorical__HomeTeam_West Ham,7.507051971390137e-05
+Draw,categorical__HomeTeam_Wolves,0.0002356225187037977
+Draw,categorical__AwayTeam_Arsenal,0.00020542346292829933
+Draw,categorical__AwayTeam_Aston Villa,0.00025419942136676774
+Draw,categorical__AwayTeam_Bournemouth,0.0
+Draw,categorical__AwayTeam_Brentford,0.00021151203268065795
+Draw,categorical__AwayTeam_Brighton,0.0002793352562410365
+Draw,categorical__AwayTeam_Burnley,0.00024142208778569634
+Draw,categorical__AwayTeam_Chelsea,6.78487945059274e-05
+Draw,categorical__AwayTeam_Crystal Palace,0.00016524420416530081
+Draw,categorical__AwayTeam_Everton,4.215060537273672e-05
+Draw,categorical__AwayTeam_Fulham,0.00012794879058386805
+Draw,categorical__AwayTeam_Leeds,0.00013300676233763922
+Draw,categorical__AwayTeam_Leicester,5.009657983072108e-05
+Draw,categorical__AwayTeam_Liverpool,0.00026002136588737377
+Draw,categorical__AwayTeam_Man City,6.738273447844981e-05
+Draw,categorical__AwayTeam_Man United,6.562961327889778e-05
+Draw,categorical__AwayTeam_Newcastle,0.00025795399934077815
+Draw,categorical__AwayTeam_Norwich,1.020394330408325e-05
+Draw,categorical__AwayTeam_Nott'm Forest,0.0
+Draw,categorical__AwayTeam_Sheffield United,3.983991226311701e-05
+Draw,categorical__AwayTeam_Southampton,0.00011254392113239373
+Draw,categorical__AwayTeam_Tottenham,0.00012154286979607515
+Draw,categorical__AwayTeam_Watford,7.023634530507251e-06
+Draw,categorical__AwayTeam_West Brom,2.2104589205634258e-05
+Draw,categorical__AwayTeam_West Ham,7.781053341842383e-05
+Draw,categorical__AwayTeam_Wolves,9.52050197951669e-05
+Draw,categorical__Season_2020-21,0.0011027454467772708
+Draw,categorical__Season_2021-22,0.0006433123500215912
+Draw,categorical__Season_2022-23,0.0005365325449898944
+Home Win,numeric__HomeAvgGoalsScored,0.001223197703439922
+Home Win,numeric__HomeAvgGoalsConceded,0.002456580464470515
+Home Win,numeric__HomeWinRate,0.000992790953013128
+Home Win,numeric__HomeAvgPoints,0.0018456613514167856
+Home Win,numeric__HomeMatchesPlayed,7.15885308741535e-05
+Home Win,numeric__AwayAvgGoalsScored,0.001892255238326301
+Home Win,numeric__AwayAvgGoalsConceded,0.0018103712255573326
+Home Win,numeric__AwayWinRate,0.0008833975648990341
+Home Win,numeric__AwayAvgPoints,0.0011322987647404577
+Home Win,numeric__AwayMatchesPlayed,3.1468852112660425e-05
+Home Win,numeric__HomeVenueAvgGoalsScored,0.0021864630465108174
+Home Win,numeric__HomeVenueAvgGoalsConceded,0.0021943915909008347
+Home Win,numeric__HomeVenueWinRate,0.0016117614508212252
+Home Win,numeric__HomeVenueAvgPoints,0.0019322526858463354
+Home Win,numeric__HomeVenueMatchesPlayed,0.00025443049939703625
+Home Win,numeric__AwayVenueAvgGoalsScored,0.0013078618759831942
+Home Win,numeric__AwayVenueAvgGoalsConceded,0.001715413922660931
+Home Win,numeric__AwayVenueWinRate,0.0009577536017217875
+Home Win,numeric__AwayVenueAvgPoints,0.0014732860469224376
+Home Win,numeric__AwayVenueMatchesPlayed,0.0005044816016641088
+Home Win,numeric__H2HHomeWinRate,0.0007844324460779868
+Home Win,numeric__H2HAwayWinRate,0.001024496965857416
+Home Win,numeric__H2HDrawRate,0.001788116935471021
+Home Win,numeric__H2HMatchesPlayed,0.0022819094525371275
+Home Win,numeric__B365H,0.0030985918223300694
+Home Win,numeric__B365D,0.0019903391519108097
+Home Win,numeric__B365A,0.004688855776008598
+Home Win,numeric__BWH,0.003665886603381464
+Home Win,numeric__BWD,0.0014225135445144542
+Home Win,numeric__BWA,0.0040877639558295105
+Home Win,numeric__IWH,0.004174026639949755
+Home Win,numeric__IWD,0.0016965429284084886
+Home Win,numeric__IWA,0.0029794225576019375
+Home Win,numeric__PSH,0.004570386956306518
+Home Win,numeric__PSD,0.0023391858986783797
+Home Win,numeric__PSA,0.004148122063346958
+Home Win,numeric__WHH,0.0031921535018438764
+Home Win,numeric__WHD,0.0018723382968937885
+Home Win,numeric__WHA,0.002529592345661968
+Home Win,numeric__VCH,0.0029355053667785413
+Home Win,numeric__VCD,0.0018268256500889475
+Home Win,numeric__VCA,0.0025526456295490536
+Home Win,numeric__MaxH,0.004215614223734068
+Home Win,numeric__MaxD,0.002295969169415443
+Home Win,numeric__MaxA,0.004436323298003359
+Home Win,numeric__AvgH,0.003568055851581564
+Home Win,numeric__AvgD,0.002130098576531377
+Home Win,numeric__AvgA,0.0037533898504444477
+Home Win,numeric__B365AHH,0.0020001379489681262
+Home Win,numeric__B365AHA,0.0016501474523703205
+Home Win,numeric__MaxAHH,0.00155926349230992
+Home Win,numeric__MaxAHA,0.0019260433532040267
+Home Win,numeric__AvgAHH,0.001962548402872698
+Home Win,numeric__AvgAHA,0.0015783083629765328
+Home Win,numeric__B365CH,0.00927124299685727
+Home Win,numeric__B365CD,0.0009021706378790762
+Home Win,numeric__B365CA,0.003940446656357913
+Home Win,numeric__BWCH,0.005240041499063708
+Home Win,numeric__BWCD,0.00195464323946504
+Home Win,numeric__BWCA,0.002959924022278038
+Home Win,numeric__IWCH,0.0044058173672826655
+Home Win,numeric__IWCD,0.0027401696002647374
+Home Win,numeric__IWCA,0.006378739500759271
+Home Win,numeric__PSCH,0.011467963998909592
+Home Win,numeric__PSCD,0.0027571502924721883
+Home Win,numeric__PSCA,0.011253787698376467
+Home Win,numeric__WHCH,0.0093527946699285
+Home Win,numeric__WHCD,0.0018196062979157334
+Home Win,numeric__WHCA,0.0024438286083136042
+Home Win,numeric__VCCH,0.0042408199654893446
+Home Win,numeric__VCCD,0.0013354356828857276
+Home Win,numeric__VCCA,0.0036116904729133143
+Home Win,numeric__MaxCH,0.010601755892150821
+Home Win,numeric__MaxCD,0.0024030267361126014
+Home Win,numeric__MaxCA,0.008281148026273107
+Home Win,numeric__AvgCH,0.00810635211226377
+Home Win,numeric__AvgCD,0.002895843758999502
+Home Win,numeric__AvgCA,0.008666248021419813
+Home Win,numeric__B365CAHH,0.0017382210003134579
+Home Win,numeric__B365CAHA,0.00219289473564349
+Home Win,numeric__MaxCAHH,0.0019129990100673463
+Home Win,numeric__MaxCAHA,0.002251940788896947
+Home Win,numeric__AvgCAHH,0.002200071806079711
+Home Win,numeric__AvgCAHA,0.00187848021470332
+Home Win,numeric__BFH,0.0
+Home Win,numeric__BFD,0.0
+Home Win,numeric__BFA,0.0
+Home Win,numeric__BFEH,0.0
+Home Win,numeric__BFED,0.0
+Home Win,numeric__BFEA,0.0
+Home Win,numeric__BFEAHH,0.0
+Home Win,numeric__BFEAHA,0.0
+Home Win,numeric__BFCH,0.0
+Home Win,numeric__BFCD,0.0
+Home Win,numeric__BFCA,0.0
+Home Win,numeric__BFECH,0.0
+Home Win,numeric__BFECD,0.0
+Home Win,numeric__BFECA,0.0
+Home Win,numeric__BFECAHH,0.0
+Home Win,numeric__BFECAHA,0.0
+Home Win,categorical__HomeTeam_Arsenal,0.00014011982881326722
+Home Win,categorical__HomeTeam_Aston Villa,4.962772363087975e-05
+Home Win,categorical__HomeTeam_Bournemouth,7.96543181746261e-06
+Home Win,categorical__HomeTeam_Brentford,6.342751641613231e-05
+Home Win,categorical__HomeTeam_Brighton,0.0005925114334981471
+Home Win,categorical__HomeTeam_Burnley,3.959057595657639e-05
+Home Win,categorical__HomeTeam_Chelsea,0.0006413679262669146
+Home Win,categorical__HomeTeam_Crystal Palace,0.00014182660564286621
+Home Win,categorical__HomeTeam_Everton,0.00024131369449785652
+Home Win,categorical__HomeTeam_Fulham,1.6658065641752662e-05
+Home Win,categorical__HomeTeam_Leeds,0.00017572756775090635
+Home Win,categorical__HomeTeam_Leicester,5.734548220193969e-05
+Home Win,categorical__HomeTeam_Liverpool,7.982704982338383e-05
+Home Win,categorical__HomeTeam_Man City,0.0003629457973252137
+Home Win,categorical__HomeTeam_Man United,0.0003489565302212689
+Home Win,categorical__HomeTeam_Newcastle,0.00012129136859612102
+Home Win,categorical__HomeTeam_Norwich,1.0658913848806171e-05
+Home Win,categorical__HomeTeam_Nott'm Forest,1.746376266187993e-05
+Home Win,categorical__HomeTeam_Sheffield United,8.89301556721533e-06
+Home Win,categorical__HomeTeam_Southampton,5.4919680820180025e-05
+Home Win,categorical__HomeTeam_Tottenham,8.278995452685604e-05
+Home Win,categorical__HomeTeam_Watford,0.00019430918230522104
+Home Win,categorical__HomeTeam_West Brom,1.1611871849191242e-05
+Home Win,categorical__HomeTeam_West Ham,5.929609344213097e-05
+Home Win,categorical__HomeTeam_Wolves,0.00011310636312556954
+Home Win,categorical__AwayTeam_Arsenal,5.6848372453747384e-05
+Home Win,categorical__AwayTeam_Aston Villa,0.0003863177022255304
+Home Win,categorical__AwayTeam_Bournemouth,0.0
+Home Win,categorical__AwayTeam_Brentford,0.00018172384459101093
+Home Win,categorical__AwayTeam_Brighton,0.000158449521185007
+Home Win,categorical__AwayTeam_Burnley,0.00018808763964548795
+Home Win,categorical__AwayTeam_Chelsea,4.425010963639455e-05
+Home Win,categorical__AwayTeam_Crystal Palace,0.00016549953520086946
+Home Win,categorical__AwayTeam_Everton,4.632540553272591e-05
+Home Win,categorical__AwayTeam_Fulham,0.0001383068006300851
+Home Win,categorical__AwayTeam_Leeds,0.0001423371781809577
+Home Win,categorical__AwayTeam_Leicester,4.728497845409043e-05
+Home Win,categorical__AwayTeam_Liverpool,0.00013937446630885248
+Home Win,categorical__AwayTeam_Man City,4.7354211279696904e-05
+Home Win,categorical__AwayTeam_Man United,1.8994335585376834e-05
+Home Win,categorical__AwayTeam_Newcastle,0.0003515852354582186
+Home Win,categorical__AwayTeam_Norwich,1.564568600660236e-05
+Home Win,categorical__AwayTeam_Nott'm Forest,0.0
+Home Win,categorical__AwayTeam_Sheffield United,5.9315843930612293e-05
+Home Win,categorical__AwayTeam_Southampton,0.0001326557918572895
+Home Win,categorical__AwayTeam_Tottenham,7.535242229682157e-05
+Home Win,categorical__AwayTeam_Watford,5.618484522875028e-06
+Home Win,categorical__AwayTeam_West Brom,2.4503622337083667e-05
+Home Win,categorical__AwayTeam_West Ham,5.688665096566026e-05
+Home Win,categorical__AwayTeam_Wolves,3.805797767506462e-05
+Home Win,categorical__Season_2020-21,0.0011524254499197773
+Home Win,categorical__Season_2021-22,0.0006072976852510098
+Home Win,categorical__Season_2022-23,0.0008806378756055931
